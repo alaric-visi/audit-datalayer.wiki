@@ -1,5 +1,3 @@
-# Architecture
-
 Audit DataLayer separates pure auditing logic (`src/engine/`) from UI presentation (`src/app/`) and server-side fetching/browser capture (`netlify/lib/`). The exact same HTTP handlers power **Vite dev/preview**, **Netlify Functions**, and the **standalone Node.js production server** (`server.mjs`).
 
 ## System Flow

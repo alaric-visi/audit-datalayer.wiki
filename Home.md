@@ -1,5 +1,3 @@
-# Audit DataLayer Wiki
-
 Welcome to the **Audit DataLayer** documentation. Audit DataLayer is a standalone TypeScript & React auditing studio for inspecting any webpage's **Schema.org structured data**, **Google Tag Manager (GTM) containers**, **GA4 / Google Ads / Floodlight tags**, **`dataLayer` pushes**, **Google Consent Mode**, and **Search / SEO essentials**—both statically from HTML source and dynamically in headless Chromium.
 
 ![Audit DataLayer Studio Overview](https://raw.githubusercontent.com/alaric-visi/audit-datalayer/main/docs/screenshots/overview.png)

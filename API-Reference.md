@@ -1,5 +1,3 @@
-# API Reference
-
 Both endpoints are `GET`-only, return `application/json; charset=utf-8` with `Cache-Control: no-store`, and reject cross-site browser requests (`Sec-Fetch-Site`).
 
 ---

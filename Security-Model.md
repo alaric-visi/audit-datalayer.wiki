@@ -1,5 +1,3 @@
-# Security Model
-
 Because Audit DataLayer fetches and renders arbitrary user-supplied URLs on the server, both backend endpoints (`/api/fetch-page` and `/api/capture-page`) implement defense-in-depth protections against SSRF, DNS rebinding, compression bombs, and open-proxy abuse.
 
 ## Endpoint Controls

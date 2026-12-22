@@ -1,5 +1,3 @@
-# Auditing Engines
-
 Audit DataLayer runs five coordinated auditing pipelines across static HTML and live headless Chromium sessions.
 
 ---

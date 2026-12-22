@@ -1,5 +1,3 @@
-# Deployment & Configuration
-
 ## Prerequisites
 
 - **Node.js 22.22.2+** (or 24.15+)

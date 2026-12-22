@@ -1,5 +1,3 @@
-# Local Testing Guide
-
 ## Interactive Testing with the Built-In Fixture
 
 The repository includes a comprehensive e-commerce HTML fixture at `test-data/sample-ecommerce-audit.html` designed to exercise every tab without needing outbound network access:
